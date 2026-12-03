@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+
+# Configuração local com credenciais
+SistemaHelpdesk/Dados/ConexaoBD.cs
+# ligação com a password — não enviar
+ConexaoBD.cs
